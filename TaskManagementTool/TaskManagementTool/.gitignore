@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.db*
+TestResults/
+node_modules/
+dist/
+.env
+logs/
+.sonarqube/
+.scannerwork/
