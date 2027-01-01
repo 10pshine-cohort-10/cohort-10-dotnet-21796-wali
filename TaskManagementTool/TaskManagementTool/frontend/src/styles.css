@@ -1,0 +1,20 @@
+:root { color-scheme: light dark; font-family: "Segoe UI", system-ui, sans-serif; --line: #8886; --accent: #1f5fbf; }
+main { max-width: 52rem; margin: auto; padding: 1rem; }
+header, nav, .filters, li { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+header { justify-content: space-between; border-bottom: 2px solid var(--line); }
+input, select, textarea, button { font: inherit; padding: .45rem .7rem; }
+.primary, [aria-pressed="true"] { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stats div { border-top: 4px solid var(--accent); padding: .5rem 0; }
+.stats strong { display: block; font-size: 3rem; }
+form { display: grid; gap: .7rem; margin: 1rem 0; }
+label { display: grid; gap: .2rem; }
+.filters { margin: 1rem 0; }
+ul { padding: 0; }
+li { border-left: 6px solid var(--line); border-bottom: 1px solid var(--line); padding: .5rem 1rem; }
+li div { flex: 1; min-width: 12rem; }
+h2 { font-size: 1.05rem; margin: 0; }
+li.High { border-left-color: #c0392b; }
+li.Medium { border-left-color: #c98a00; }
+[role="alert"] { color: #c0392b; }
+nav a { padding: .45rem .7rem; } nav a.active { border-bottom: 3px solid var(--accent); } li { justify-content: space-between; }
